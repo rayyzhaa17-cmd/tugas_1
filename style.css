@@ -1,0 +1,75 @@
+/* style.css */
+
+/* 1. Reset Dasar dan Pengaturan Font */
+body {
+  /* Mengatur font yang mudah dibaca, dengan fallback sans-serif */
+  font-family: "Arial", "Helvetica Neue", Helvetica, sans-serif;
+  line-height: 1.6; /* Kerapatan baris untuk keterbacaan */
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f9; /* Warna latar belakang halaman yang lembut */
+  color: #333; /* Warna teks utama */
+}
+
+/* 2. Tata Letak Kontainer Utama (Body/CV) */
+.cv-container {
+  max-width: 850px; /* Lebar maksimum CV */
+  margin: 40px auto; /* Margin atas/bawah 40px, auto untuk di tengah */
+  padding: 30px 40px;
+  background-color: #fff; /* Latar belakang CV putih bersih */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Efek bayangan ringan */
+  border-radius: 8px; /* Sudut membulat */
+}
+
+/* 3. Gaya Judul */
+h1 {
+  text-align: center;
+  color: #2c3e50; /* Warna biru tua untuk kesan profesional */
+  margin-bottom: 5px;
+  border-bottom: 3px solid #3498db; /* Garis bawah biru */
+  padding-bottom: 10px;
+}
+
+h2 {
+  color: #3498db; /* Biru cerah untuk sub-judul */
+  border-bottom: 2px solid #ecf0f1; /* Garis pemisah yang halus */
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+/* 4. Gaya Foto Profil */
+img {
+  display: block; /* Agar bisa diatur margin auto */
+  margin: 20px auto; /* Posisikan foto di tengah */
+  border-radius: 50%; /* Membuat foto berbentuk lingkaran */
+  border: 5px solid #bdc3c7; /* Garis tepi abu-abu */
+  object-fit: cover; /* Memastikan gambar terisi penuh tanpa distorsi */
+}
+
+/* 5. Gaya Daftar (Pendidikan, Pengalaman, Keahlian) */
+ul,
+ol {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* 6. Gaya Footer */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  border-top: 1px dashed #bdc3c7;
+  color: #7f8c8d; /* Warna abu-abu untuk teks footer */
+  font-size: 0.9em;
+}
+
+/* 7. Pengaturan Garis Pemisah (HR) */
+hr {
+  border: none;
+  border-top: 1px solid #bdc3c7; /* Garis tipis abu-abu */
+  margin: 20px 0;
+}
